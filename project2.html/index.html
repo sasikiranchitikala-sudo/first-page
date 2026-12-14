@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#101a24">
+  <meta name="description" content="Nexsora is your personal workspace for projects, tasks, schedules, and team activity.">
+  <title>Nexsora — Your workspace home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <section id="introScreen" class="intro-screen" aria-label="Nexsora introduction">
+    <div class="intro-scene" aria-hidden="true">
+      <span class="intro-horizon"></span>
+      <span class="intro-robot-aura"></span>
+      <svg class="intro-robot-library" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="robot-shell" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#f0e9ff"/>
+            <stop offset="0.24" stop-color="#7187b4"/>
+            <stop offset="0.56" stop-color="#263650"/>
+            <stop offset="0.82" stop-color="#a8d7e8"/>
+            <stop offset="1" stop-color="#e8c9ff"/>
+          </linearGradient>
+          <linearGradient id="robot-dark" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#52618f"/>
+            <stop offset="0.45" stop-color="#101b33"/>
+            <stop offset="1" stop-color="#050b17"/>
+          </linearGradient>
+          <linearGradient id="robot-visor" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f4c9ff"/>
+            <stop offset="0.4" stop-color="#8f6dff"/>
+            <stop offset="1" stop-color="#28e9ff"/>
+          </linearGradient>
+          <radialGradient id="robot-core">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset="0.22" stop-color="#bffbff"/>
+            <stop offset="0.5" stop-color="#43dfff"/>
+            <stop offset="1" stop-color="#8261ff" stop-opacity="0.15"/>
+          </radialGradient>
+          <symbol id="nexsora-robot" viewBox="0 0 360 480">
+            <ellipse class="intro-robot-floor" cx="180" cy="452" rx="104" ry="14"/>
+            <ellipse cx="180" cy="232" rx="153" ry="61" fill="none" stroke="#4fe7ff" stroke-width="2" opacity=".55" transform="rotate(-24 180 232)"/>
+            <ellipse cx="180" cy="232" rx="130" ry="48" fill="none" stroke="#b36cff" stroke-width="1.5" opacity=".72" transform="rotate(35 180 232)"/>
+            <path d="m70 167-48-38 25 78-24 52 65-42m201-50 48-38-25 78 24 52-65-42" fill="url(#robot-dark)" stroke="#7cdff5" stroke-width="3"/>
+            <path d="m56 202-39 17 36 7-21 25 53-18m219-31 39 17-36 7 21 25-53-18" fill="none" stroke="#b987ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M151 107 138 69l28 23 14-68 17 67 30-25-16 44" fill="url(#robot-shell)" stroke="#e0e5ff" stroke-width="3" stroke-linejoin="round"/>
+            <path d="m162 55 18-34 18 35" fill="none" stroke="#5beaff" stroke-width="3" opacity=".9"/>
+            <path d="M130 112 180 82l50 30 19 68-17 36H128l-17-36z" fill="url(#robot-shell)" stroke="#d8eaff" stroke-width="3"/>
+            <path d="m135 127 45-26 45 26-8 47h-74z" fill="url(#robot-dark)" stroke="#a7b9ff" stroke-width="2"/>
+            <path d="M150 148q30-18 60 0l-4 17q-26 14-52 0z" fill="#070e20" stroke="#55ebff" stroke-width="2"/>
+            <path d="m159 151 7-4v12l-7 3zm16-6 7-2v17l-7-1zm16 2 7 4v11l-7-3z" fill="url(#robot-visor)"/>
+            <circle cx="180" cy="155" r="4" fill="#fff"/>
+            <path d="m135 189 45 10 45-10 28 30-17 106-56 34-56-34-17-106z" fill="url(#robot-shell)" stroke="#c9e8ff" stroke-width="3"/>
+            <path d="m135 207 45 12 45-12 13 19-12 72-46 28-46-28-12-72z" fill="url(#robot-dark)" stroke="#768dc8" stroke-width="2"/>
+            <path d="m180 223 32 28-32 49-32-49z" fill="url(#robot-core)" stroke="#a8fbff" stroke-width="2"/>
+            <path d="m180 231 17 20-17 32-17-32z" fill="url(#robot-visor)"/>
+            <path d="m118 230-38 44 10 17 39-30m133-31 38 44-10 17-39-30" fill="none" stroke="url(#robot-shell)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="m84 268-24 21 14 22 22-13m180-30 24 21-14 22-22-13" fill="url(#robot-dark)" stroke="#a5dff2" stroke-width="3"/>
+            <path d="m154 325-14 67 23 29 17-16 17 16 23-29-14-67" fill="url(#robot-dark)" stroke="#acc9e9" stroke-width="3"/>
+            <path d="m143 386 20 4 17 15-17 34-35-9zm74 0-20 4-17 15 17 34 35-9z" fill="url(#robot-shell)" stroke="#bbd9ef" stroke-width="3"/>
+            <path d="m142 349 38 20 38-20m-52 14 14 8 14-8m-31 37 17 9 17-9" fill="none" stroke="#53eaff" stroke-width="3" stroke-linecap="round"/>
+            <path d="m112 180 13 6-16 31-15-11zm136 0-13 6 16 31 15-11z" fill="#f3eaff" opacity=".8"/>
+            <circle cx="47" cy="130" r="7" fill="#66efff"/><circle cx="316" cy="294" r="5" fill="#be79ff"/>
+            <path d="m292 104 13 22-25 18-12-17zM66 340l18 13-14 26-21-9z" fill="#6a75d9" stroke="#a8f6ff" stroke-width="2" opacity=".9"/>
+          </symbol>
+        </defs>
+      </svg>
+      <span class="intro-drone"></span>
+      <svg class="intro-robot intro-robot-right" viewBox="0 0 360 480" focusable="false"><use href="#nexsora-robot"/></svg>
+    </div>
+    <div class="intro-content">
+      <h1 class="intro-logo">Nexsora</h1>
+      <p class="intro-tagline">Your world, organized</p>
+      <form class="intro-login" onsubmit="handleDemoLogin(event)">
+        <h2>Sign in</h2>
+        <p class="intro-login-copy">Continue to your Nexsora workspace.</p>
+        <label for="loginEmail">Email
+          <input id="loginEmail" name="email" type="email" autocomplete="off" placeholder="demo@example.com" required>
+        </label>
+        <label for="loginPassword">Password
+          <input id="loginPassword" name="password" type="password" autocomplete="off" placeholder="Choose a demo password" required>
+        </label>
+        <button class="intro-enter" type="submit">Sign in</button>
+        <p class="intro-demo-note">Demo sign-in only: use a fictional email and any password. Nothing is sent or saved.</p>
+      </form>
+    </div>
+  </section>
+
+  <div id="workspace" class="app hidden">
+    <aside class="sidebar">
+      <button class="brand" type="button" aria-label="Nexsora home" onclick="showSection('dashboard')"><span class="brand-mark">N</span><span class="brand-name">Nexsora</span></button>
+      <div class="nav-label">Workspace</div>
+      <button class="nav-button active" data-section="dashboard" aria-label="Home" aria-current="page" title="Home" onclick="showSection('dashboard')"><span class="nav-icon">⌂</span><span>Home</span></button>
+      <button class="nav-button" data-section="projects" aria-label="Projects" title="Projects" onclick="showSection('projects')"><span class="nav-icon">▦</span><span>Projects</span></button>
+      <button class="nav-button" data-section="tasks" aria-label="My tasks" title="My tasks" onclick="showSection('tasks')"><span class="nav-icon">✓</span><span>My tasks</span></button>
+      <button class="nav-button" data-section="calendar" aria-label="Calendar" title="Calendar" onclick="showSection('calendar')"><span class="nav-icon">◷</span><span>Calendar</span></button>
+      <button class="nav-button" data-section="assistant" aria-label="AI Assistant" title="AI Assistant" onclick="showSection('assistant')"><span class="nav-icon">✦</span><span>AI Assistant</span></button>
+      <button class="nav-button" data-section="contacts" aria-label="Contact" title="Contact" onclick="showSection('contacts')"><span class="nav-icon">✉</span><span>Contact</span></button>
+      <div class="nav-label">Tools</div>
+      <button class="nav-button nav-extra" data-section="reports" aria-label="Reports" title="Reports" onclick="showSection('reports')"><span class="nav-icon">⌁</span><span>Reports</span></button>
+      <div class="sidebar-footer">
+        <div class="profile"><span class="avatar">JD</span><div><strong>Jordan Davis</strong><span>Personal workspace</span></div></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="search"><span aria-hidden="true">⌕</span><input id="globalSearch" type="search" aria-keyshortcuts="Control+K Meta+K" placeholder="Search workspace" oninput="filterContent()"></div>
+        <div class="top-actions">
+          <button id="globalVoiceButton" class="voice-assistant-button" type="button" aria-label="Start voice assistant" title="Start voice assistant (Alt+V)" onclick="openVoiceAssistant()">🎙 <span>Voice</span></button>
+          <div class="notification-wrap">
+            <button id="notificationButton" class="icon-button" type="button" aria-label="Notifications" aria-expanded="false" aria-controls="notificationPanel" onclick="toggleNotifications()">♢<span id="notificationBadge" class="notification-badge">7</span></button>
+            <div id="notificationPanel" class="notification-panel hidden" role="dialog" aria-label="Notifications">
+              <div class="notification-heading">
+                <strong>Notifications</strong>
+                <button type="button" onclick="markAllNotificationsRead()">Mark all as read</button>
+              </div>
+              <div id="notificationDetail" class="notification-detail hidden" aria-live="polite"></div>
+              <ul class="notification-list">
+                <li><button class="notification-item unread" type="button" data-notification data-title="Task completed" data-message="Website redesign has been marked as complete. The updated layout and responsive improvements are now ready for review." onclick="openNotification(this)">
+                  <span class="notification-icon">✓</span>
+                  <div class="notification-copy"><strong>Task completed</strong><span>Website redesign has been marked as complete.</span><small>5 minutes ago</small></div>
+                </button></li>
+                <li><button class="notification-item unread" type="button" data-notification data-title="Meeting reminder" data-message="Design review starts at 4:00 PM today. Please join the meeting with the latest Mobile App screens and your review notes." onclick="openNotification(this)">
+                  <span class="notification-icon">◷</span>
+                  <div class="notification-copy"><strong>Meeting reminder</strong><span>Design review starts at 4:00 PM today.</span><small>1 hour ago</small></div>
+                </button></li>
+                <li><button class="notification-item unread" type="button" data-notification data-title="Surprise unlocked" data-message="A sample Momentum Maker badge is ready to celebrate steady progress across your projects. Take a moment to enjoy the little win." onclick="openNotification(this)">
+                  <span class="notification-icon surprise">✦</span>
+                  <div class="notification-copy"><strong>Surprise unlocked</strong><span>A little badge to celebrate your project momentum.</span><small>Just now</small></div>
+                </button></li>
+                <li><button class="notification-item unread" type="button" data-notification data-title="A little breather" data-message="You have made progress today. Step away for a few minutes, recharge, and come back fresh." onclick="openNotification(this)">
+                  <span class="notification-icon surprise">☕</span>
+                  <div class="notification-copy"><strong>A little breather</strong><span>Take a short break and celebrate what you have finished.</span><small>Today</small></div>
+                </button></li>
+                <li><button class="notification-item unread" type="button" data-notification data-title="Sample job offer: Product Designer" data-message="Northstar Studio is looking for a Product Designer. Review the role details and confirm the offer directly with the employer before sharing personal information." onclick="openNotification(this)">
+                  <span class="notification-icon job">✉</span>
+                  <div class="notification-copy"><strong>Sample job offer: Product Designer</strong><span>Northstar Studio · Product Design</span><small>Today</small></div>
+                </button></li>
+                <li><button class="notification-item unread" type="button" data-notification data-title="Sample job offer: Frontend Developer" data-message="Brightwave Labs has a Frontend Developer opening that may fit your skills. Verify the company and terms before replying." onclick="openNotification(this)">
+                  <span class="notification-icon job">✉</span>
+                  <div class="notification-copy"><strong>Sample job offer: Frontend Developer</strong><span>Brightwave Labs · Engineering</span><small>Yesterday</small></div>
+                </button></li>
+                <li><button class="notification-item unread" type="button" data-notification data-title="Important news: 2026 calendar dates" data-message="U.S. federal holidays and selected observances for 2026 are now available in your calendar." onclick="openNotification(this)">
+                  <span class="notification-icon news">!</span>
+                  <div class="notification-copy"><strong>Important news: 2026 calendar dates</strong><span>Plan ahead for holidays and observances.</span><small>Today</small></div>
+                </button></li>
+              </ul>
+            </div>
+          </div>
+          <button class="icon-button" type="button" aria-label="Settings" onclick="openSettings()">⚙</button>
+          <button class="add-button" type="button" onclick="showToast('New item created')">+ Create new</button>
+        </div>
+      </header>
+
+      <div class="content">
+        <section id="dashboard" class="section">
+          <div class="page-heading">
+            <div><span class="dashboard-eyebrow">YOUR WORKSPACE</span><h1>Welcome back, Jordan.</h1><p>A clear view of your projects, priorities, and team momentum.</p></div>
+            <span class="date-label" id="dateLabel"></span>
+          </div>
+
+          <div class="metrics searchable">
+            <article class="metric"><div class="metric-top"><span>Active projects</span><span class="metric-icon">▦</span></div><h2>12</h2><span class="trend">↑ 8% this month</span></article>
+            <article class="metric"><div class="metric-top"><span>Tasks complete</span><span class="metric-icon">✓</span></div><h2>84%</h2><span class="trend">↑ 12% this week</span></article>
+            <article class="metric"><div class="metric-top"><span>Team members</span><span class="metric-icon">♙</span></div><h2>48</h2><span class="trend neutral">Across 6 teams</span></article>
+            <article class="metric"><div class="metric-top"><span>Storage used</span><span class="metric-icon">▱</span></div><h2>68%</h2><span class="trend neutral">68 GB of 100 GB</span></article>
+          </div>
+
+          <article class="today-spotlight searchable" aria-labelledby="todaySpotlightHeading">
+            <div class="spotlight-copy">
+              <span class="spotlight-kicker">Good to see you</span>
+              <h2 id="todaySpotlightHeading">Make today count. Your next best step is ready.</h2>
+              <p>You have 3 priorities waiting, 1 team review coming up, and plenty of momentum to carry forward.</p>
+              <div class="spotlight-actions">
+                <button class="spotlight-primary" type="button" onclick="showSection('tasks')">View today's priorities</button>
+                <button class="spotlight-secondary" type="button" onclick="showSection('calendar')">Open my schedule</button>
+              </div>
+            </div>
+            <div class="focus-progress" aria-label="Today's daily progress">
+              <div class="focus-progress-heading"><strong>Daily progress</strong><span>On track</span></div>
+              <div class="focus-progress-row">
+                <div class="progress-ring" aria-label="72 percent complete"><strong>72%</strong></div>
+                <div class="focus-progress-copy"><strong>18 of 25 points</strong><span>Finish 2 more priorities to reach today's goal.</span></div>
+              </div>
+            </div>
+          </article>
+
+          <div class="dashboard-grid">
+            <article class="panel searchable">
+              <div class="panel-heading"><h2>Activity overview</h2><button onclick="showToast('Date range changed')">This month⌄</button></div>
+              <div class="chart">
+                <div class="bar" style="height:42%"></div><div class="bar" style="height:58%"></div><div class="bar" style="height:50%"></div>
+                <div class="bar" style="height:76%"></div><div class="bar" style="height:64%"></div><div class="bar" style="height:88%"></div>
+                <div class="bar" style="height:72%"></div><div class="bar" style="height:96%"></div>
+              </div>
+              <div class="chart-labels"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+            </article>
+
+            <article class="panel searchable">
+              <div class="panel-heading"><h2>Today's tasks</h2><button onclick="showSection('tasks')">View all</button></div>
+              <div class="task-list">
+                <label class="task"><input type="checkbox" onchange="toggleTask(this)"><span><strong>Review project proposal</strong><small>Today · 10:00 AM</small></span><span class="status">High</span></label>
+                <label class="task"><input type="checkbox" onchange="toggleTask(this)"><span><strong>Team design sync</strong><small>Today · 1:30 PM</small></span><span class="status">Meeting</span></label>
+                <label class="task"><input type="checkbox" onchange="toggleTask(this)"><span><strong>Publish weekly report</strong><small>Today · 4:00 PM</small></span><span class="status">Due</span></label>
+              </div>
+            </article>
+          </div>
+
+          <div class="quick-grid">
+            <button class="quick-card searchable" onclick="showSection('projects')"><span>▦</span><strong>Open projects</strong></button>
+            <button class="quick-card searchable" onclick="showSection('tasks')"><span>✓</span><strong>Manage tasks</strong></button>
+            <button class="quick-card searchable" onclick="showSection('calendar')"><span>◷</span><strong>Plan schedule</strong></button>
+            <button class="quick-card searchable" onclick="showToast('Document editor opened')"><span>＋</span><strong>Create document</strong></button>
+            <button class="quick-card searchable" onclick="showSection('assistant')"><span>✦</span><strong>Ask AI assistant</strong></button>
+          </div>
+
+        </section>
+
+        <section id="projects" class="section hidden">
+          <div class="page-heading"><div><h1>Projects</h1><p>Organize and monitor every piece of work.</p></div></div>
+          <div class="feature-grid">
+            <article class="feature-card searchable"><span class="metric-icon">A</span><h3>Website redesign</h3><p>18 of 24 tasks completed. Target launch in 8 days.</p></article>
+            <article class="feature-card searchable"><span class="metric-icon">M</span><h3>Marketing campaign</h3><p>Planning content, channels, and campaign performance.</p></article>
+            <article class="feature-card searchable"><span class="metric-icon">P</span><h3>Product roadmap</h3><p>Coordinate quarterly priorities and team milestones.</p></article>
+          </div>
+        </section>
+
+        <section id="reports" class="section hidden">
+          <div class="page-heading"><div><h1>Reports</h1><p>Track progress across your projects and team.</p></div></div>
+          <div class="feature-grid">
+            <article class="feature-card searchable"><span class="metric-icon">▦</span><h3>Project activity</h3><p>12 active projects, up 8% this month.</p></article>
+            <article class="feature-card searchable"><span class="metric-icon">✓</span><h3>Task progress</h3><p>84% of tasks are complete, up 12% this week.</p></article>
+            <article class="feature-card searchable"><span class="metric-icon">♙</span><h3>Team overview</h3><p>48 team members collaborating across 6 teams.</p></article>
+          </div>
+        </section>
+
+        <section id="tasks" class="section hidden">
+          <div class="page-heading"><div><h1>My tasks</h1><p>Stay focused on what needs your attention.</p></div></div>
+          <article class="panel">
+            <div class="task-list searchable">
+              <label class="task"><input type="checkbox" onchange="toggleTask(this)"><span><strong>Prepare client presentation</strong><small>Due today</small></span><span class="status">High</span></label>
+              <label class="task"><input type="checkbox" onchange="toggleTask(this)"><span><strong>Update project budget</strong><small>Due tomorrow</small></span><span class="status">Finance</span></label>
+              <label class="task"><input type="checkbox" onchange="toggleTask(this)"><span><strong>Share meeting notes</strong><small>Due Friday</small></span><span class="status">Team</span></label>
+              <label class="task"><input type="checkbox" onchange="toggleTask(this)"><span><strong>Draft product launch email</strong><small>Today · 2:30 PM</small></span><span class="status">Content</span></label>
+              <label class="task"><input type="checkbox" onchange="toggleTask(this)"><span><strong>Review mobile app prototypes</strong><small>Tomorrow · 11:00 AM</small></span><span class="status">Design</span></label>
+              <label class="task"><input type="checkbox" onchange="toggleTask(this)"><span><strong>Confirm vendor timeline</strong><small>Due Friday</small></span><span class="status">Operations</span></label>
+              <label class="task"><input type="checkbox" onchange="toggleTask(this)"><span><strong>Prepare sprint retrospective</strong><small>Due Monday</small></span><span class="status">Team</span></label>
+            </div>
+          </article>
+        </section>
+
+        <section id="calendar" class="section hidden">
+          <div class="page-heading"><div><h1>Plan your schedule</h1><p>Keep meetings, appointments, and personal plans organized.</p></div></div>
+          <div class="schedule-grid">
+            <article class="panel">
+              <div class="panel-heading"><h2>Add an event</h2></div>
+              <form id="scheduleForm" class="schedule-form" onsubmit="addScheduleEvent(event)">
+                <div class="schedule-field full"><label for="scheduleTitle">Event name</label><input id="scheduleTitle" type="text" maxlength="80" placeholder="e.g. Team planning" required></div>
+                <div class="schedule-field"><label for="scheduleDate">Date</label><input id="scheduleDate" type="date" required></div>
+                <div class="schedule-field"><label for="scheduleTime">Time</label><input id="scheduleTime" type="time" required></div>
+                <div class="schedule-field full"><label for="scheduleType">Event type</label><select id="scheduleType"><option>Work</option><option>Personal</option><option>Study</option><option>Appointment</option><option>Travel</option></select></div>
+                <div class="schedule-field full"><label for="scheduleNote">Notes <span style="color:var(--muted);font-weight:500">(optional)</span></label><textarea id="scheduleNote" maxlength="240" placeholder="Add a location or a short note"></textarea></div>
+                <button class="schedule-submit" type="submit">＋ Add to schedule</button>
+              </form>
+            </article>
+            <article class="panel">
+              <div class="panel-heading">
+                <div><h2>Your agenda</h2><p id="agendaCount" class="trend neutral" aria-live="polite"></p></div>
+                <div class="agenda-controls">
+                  <select id="agendaFilter" aria-label="Filter scheduled events" onchange="renderSchedule()">
+                    <option value="upcoming">Upcoming</option>
+                    <option value="today">Today</option>
+                    <option value="all">All events</option>
+                  </select>
+                </div>
+              </div>
+              <div id="agendaList" class="agenda-list" aria-live="polite"></div>
+            </article>
+          </div>
+        </section>
+
+        <section id="assistant" class="section hidden">
+          <div class="page-heading">
+            <div><h1>Nexsora AI</h1><p>Ask about AI, general topics, or code. Nexsora answers directly and stays focused on what you asked.</p></div>
+          </div>
+          <div class="ai-layout">
+            <header class="ai-header">
+              <div class="ai-identity"><span class="ai-mark">AI</span><div><strong>Nexsora Assistant</strong><small id="aiStatus">● Connecting to AI...</small></div></div>
+              <div class="ai-controls">
+                <button id="aiSpeechToggle" class="ai-speech-toggle" type="button" onclick="toggleAiSpeech()" aria-label="Mute spoken responses" title="Mute spoken responses">🔊</button>
+                <button class="ai-clear" type="button" onclick="clearAiChat()">Clear chat</button>
+              </div>
+            </header>
+            <div id="aiMessages" class="ai-messages" aria-live="polite">
+              <div class="ai-message assistant">Hello! Ask me a question, and I’ll answer it directly based on what you asked. I can help with AI, general topics, and code. I’ll ask for clarification only if an essential detail is missing.</div>
+            </div>
+            <form class="ai-compose" onsubmit="sendAiMessage(event)">
+              <textarea id="aiInput" rows="1" maxlength="4000" placeholder="Type your question..." aria-label="Question for Nexsora AI" required></textarea>
+              <button id="aiMicButton" class="ai-mic" type="button" onclick="toggleVoiceInput()" aria-label="Start voice input" title="Start voice input">🎙</button>
+              <button id="aiSendButton" class="ai-send" type="submit" aria-label="Send message">➤</button>
+            </form>
+          </div>
+        </section>
+
+        <section id="contacts" class="section hidden">
+          <div class="page-heading"><div><h1>Contact us</h1><p>Share your details and tell us how we can help.</p></div></div>
+          <div class="contact-layout">
+            <article class="panel">
+              <div class="panel-heading"><h2>Reach out</h2></div>
+              <div class="contact-details">
+                <div class="contact-detail"><span class="contact-detail-icon">✉</span><div><strong>Email</strong>hello@nexora.example</div></div>
+                <div class="contact-detail"><span class="contact-detail-icon">☎</span><div><strong>Phone</strong>+1 (555) 010-2026</div></div>
+                <div class="contact-detail"><span class="contact-detail-icon">⌖</span><div><strong>Hours</strong>Monday–Friday, 9 AM–6 PM</div></div>
+              </div>
+            </article>
+
+            <article class="panel searchable">
+              <div class="panel-heading"><h2>Send your details</h2></div>
+              <form id="contactForm" class="contact-form" onsubmit="submitContact(event)">
+                <div class="schedule-field"><label for="contactName">Full name</label><input id="contactName" name="name" type="text" autocomplete="name" maxlength="80" placeholder="Your name" required></div>
+                <div class="schedule-field"><label for="contactEmail">Email address</label><input id="contactEmail" name="email" type="email" autocomplete="email" maxlength="120" placeholder="you@example.com" required></div>
+                <div class="schedule-field"><label for="contactPhone">Phone number</label><input id="contactPhone" name="phone" type="tel" autocomplete="tel" maxlength="30" placeholder="+1 555 000 0000"></div>
+                <div class="schedule-field"><label for="contactTopic">Topic</label><select id="contactTopic" name="topic" required><option value="">Choose a topic</option><option>General enquiry</option><option>Project support</option><option>Partnership</option><option>Feedback</option></select></div>
+                <div class="schedule-field full"><label for="contactMessage">Message</label><textarea id="contactMessage" name="message" maxlength="1000" rows="5" placeholder="How can we help?" required></textarea></div>
+                <label class="contact-consent"><input id="contactConsent" type="checkbox" required><span>I agree to have these details saved on this device for this demo.</span></label>
+                <button class="contact-submit" type="submit">Send details</button>
+              </form>
+            </article>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+  <div id="settingsBackdrop" class="settings-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settingsTitle" onclick="closeSettings(event)">
+    <div class="settings-modal">
+      <div class="settings-heading">
+        <h2 id="settingsTitle">Workspace settings</h2>
+        <button class="settings-close" type="button" aria-label="Close settings" onclick="closeSettings()">×</button>
+      </div>
+      <div class="settings-body">
+        <section class="settings-section">
+          <h3>Appearance</h3>
+          <label class="settings-field"><span>Theme</span><select id="settingsTheme"><option value="light">Light</option><option value="dark">Dark</option></select></label>
+          <label class="settings-field"><span>Text size</span><select id="settingsFont"><option value="small">Small</option><option value="medium" selected>Medium</option><option value="large">Large</option></select></label>
+          <div class="settings-field">
+            <label>Accent color</label>
+            <div class="accent-options" aria-label="Accent color">
+              <button type="button" class="accent-option active" style="background:#315f7d" data-accent="#315f7d" aria-label="Blue"></button>
+              <button type="button" class="accent-option" style="background:#36795c" data-accent="#36795c" aria-label="Green"></button>
+              <button type="button" class="accent-option" style="background:#74658f" data-accent="#74658f" aria-label="Purple"></button>
+              <button type="button" class="accent-option" style="background:#ad7538" data-accent="#ad7538" aria-label="Orange"></button>
+            </div>
+          </div>
+        </section>
+
+        <section class="settings-section">
+          <h3>Workspace</h3>
+          <label class="settings-field"><span>Display name</span><input id="settingsName" type="text" maxlength="30" value="Jordan Davis"></label>
+          <label class="settings-toggle"><span>Compact spacing</span><input id="settingsCompact" type="checkbox"></label>
+          <label class="settings-toggle"><span>Reduce animations</span><input id="settingsMotion" type="checkbox"></label>
+        </section>
+
+        <section class="settings-section full">
+          <h3>Notifications and assistant</h3>
+          <label class="settings-toggle"><span>Show notification badge</span><input id="settingsBadge" type="checkbox" checked></label>
+          <label class="settings-toggle"><span>Enable spoken AI responses</span><input id="settingsVoice" type="checkbox" checked></label>
+        </section>
+      </div>
+      <div class="settings-footer">
+        <button class="settings-reset" type="button" onclick="resetSettings()">Reset to default</button>
+        <div class="settings-footer-actions">
+          <button class="settings-reset" type="button" onclick="closeSettings()">Cancel</button>
+          <button class="settings-save" type="button" onclick="saveSettings()">Save changes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="cursorGlow" class="cursor-glow" aria-hidden="true"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
